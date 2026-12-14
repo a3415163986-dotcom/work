@@ -1,0 +1,8 @@
+{
+ "python.defaultInterpreterPath":"${workspaceFolder}\\.venv\\Scripts\\python.exe",
+ "terminal.integrated.fontSize":16,
+ "terminal.integrated.defaultLocation":"view",
+ "files.exclude":{ "**/__pycache__":true,".venv":true },
+ "editor.fontSize":15,
+ "editor.minimap.enabled":false
+}

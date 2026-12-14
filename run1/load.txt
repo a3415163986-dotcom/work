@@ -1,0 +1,9 @@
+>>> dataset = load_dataset("ailsntua/QEvasion")
+train (3448, 20)   test (308, 20)   |   question + interview_answer
+>>> mapping = {name:i for i,name in enumerate(names)}
+ID  clarity_label       train    test
+0   Clear Reply         1052      79
+1   Ambivalent          2040     206
+2   Clear Non-Reply      356      23
+>>> len(set(a.group) & set(b.group))
+39 shared interview URLs

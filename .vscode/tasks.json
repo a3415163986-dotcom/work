@@ -1,0 +1,14 @@
+{
+ "version":"2.0.0",
+ "tasks":[{
+  "label":"QNLI 标注比例对比",
+  "type":"process",
+  "command":"${workspaceFolder}\\.venv\\Scripts\\python.exe",
+  "args":["-u","efficiency.py"],
+  "options":{"cwd":"${workspaceFolder}"},
+  "group":{"kind":"build","isDefault":true},
+  "presentation":{"reveal":"always","focus":true,"panel":"dedicated","clear":true,"echo":false,"showReuseMessage":false},
+  "problemMatcher":[]
+ }]
+}
+

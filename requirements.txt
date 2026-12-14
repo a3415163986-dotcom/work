@@ -1,0 +1,12 @@
+pandas==3.1.2
+pyarrow==26.0.1
+datasets==5.2.0
+numpy==2.5.5
+scipy==1.18.1
+scikit-learn==1.10.0
+tokenizers==0.23.3
+transformers==5.27.1
+matplotlib==3.11.2
+seaborn==0.13.2
+onnxruntime==1.32.0
+cloudpickle==3.1.3
